@@ -1,0 +1,6 @@
+rules:
+  - id: eval-interdit
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: eval() permet l'exécution de code arbitraire
+    pattern: eval(...)
