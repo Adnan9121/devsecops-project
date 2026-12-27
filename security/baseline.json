@@ -1,0 +1,7 @@
+{
+  "secrets": 76,
+  "sast_error": 15,
+  "cve_critical": 10,
+  "cve_high": 61,
+  "dast_high": 0
+}
