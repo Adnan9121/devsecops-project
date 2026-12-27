@@ -44,7 +44,7 @@ jobs:
       - name: SBOM (Syft)
         run: docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$PWD/reports:/r" anchore/syft:v1.57.2 "$IMAGE:$GITHUB_SHA" -o cyclonedx-json=/r/sbom.json
       - name: SCA et image (Grype)
-        run: docker run --rm -v "$PWD/reports:/r" anchore/grype:v0.123.0 sbom:/r/sbom.json -o json --file /r/grype.json
+        run: docker run --rm -v "$PWD/reports:/r" anchore/grype:v0.122.1 sbom:/r/sbom.json -o json --file /r/grype.json
 
       - uses: docker/login-action@dbcb813823bdd20940b903addbd779551569679f # v4.6.0
         with:
